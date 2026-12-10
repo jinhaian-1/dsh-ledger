@@ -1,0 +1,32 @@
+{
+  "name": "dsh-ledger",
+  "version": "0.1.0",
+  "description": "ThinkAid: a small thinking aid for DSH. When history is reloaded, it first sees what was just said. As a by-product, it keeps a local file of DSH session turns. Writes local files only; no extra model calls; nothing leaves the machine.",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.png"
+  },
+  "files": ["index.js", "client.js", "ledger.mjs", "cordis.patch.yml", "settings.html", "preview.html", "README.md", "locale/*.json", "icon.png"],
+  "peerDependencies": {
+    "@deepseek-ai/schemastery": "^3.18.1"
+  },
+  "license": "MIT",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-settings",
+        "@deepseek-ai/dsh-client-ui-plugin-manager"
+      ]
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "ThinkAid",
+    "description": "A small thinking aid for DSH: when history is reloaded, it first sees what was just said. As a by-product, it keeps a local file of DSH session messages. Writes local files only; no extra model requests; nothing leaves the machine."
+  }
+}

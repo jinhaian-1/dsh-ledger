@@ -1,0 +1,13 @@
+- insert:
+    - id: dsh-ledger
+      name: dsh-ledger
+      config:
+        remindEntry: all
+        handoffSource: true
+        thresholdUnit: value
+        threshold: 20
+        thresholdPercent: 20
+        remindMode: both
+        autoHandoff: true
+        pickCount: 10
+        withGoal: true
