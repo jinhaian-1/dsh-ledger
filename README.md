@@ -71,13 +71,17 @@ node ledger.mjs settle
 以下按 DSH 桌面版（Windows）写的；别的系统把路径换掉就行。
 
 ```text
-1. 拿到插件目录
-   有 git：   git clone https://github.com/<你的用户名>/dsh-think-aid.git
+1. 拿到插件目录（三选一）
+   有 git：   git clone https://github.com/Jinhaian-1/DSH-Ledger.git
    没有 git： 仓库页 Code → Download ZIP，解压到任意目录
+   只要装好的：从 https://github.com/Jinhaian-1/DSH-Ledger/releases/tag/v0.1.0
+              下载 dsh-ledger-0.1.0.tgz，直接跳到第 2 步，装它（见下）
 
 2. 装进 DSH
    打开 DSH → 插件 → 安装，安装源填这个目录的路径，选 link:
    或者命令行：dsh plugin --profile <你的 profile> add "<这个目录的完整路径>"
+   用 tgz 的话：dsh plugin --profile <你的 profile> add "<dsh-ledger-0.1.0.tgz 的完整路径>"
+              （tgz 装的是拷贝，不是 link:，之后改源码不会即时生效）
 
 3. 重启 DSH
 
